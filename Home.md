@@ -1,6 +1,6 @@
 # 1er Laboratorio Comunicaciones
 ***
-Autores: Santiago Castañeda, Jonathan Briceño, Samuel Galvis, Fabian xxxx
+Autores: Santiago Castañeda, Jonathan Briceño, Samuel Galvis, Fabian Vergara
 
 _Universidad Militar Nueva Granada_
 _2022_
@@ -78,4 +78,7 @@ Peso: 5 gramos
 
 
 ## Conclusiones
+
+- El protocolo RS232 posee un rango de salida de nivel alto para el driver de un rango entre 3 Voltios a 15 Voltios y para un nivel bajo de entre 3 a -15 Voltios, algo completamente diferente a la logica TTL actual. Esto nos permite mayores distancias de cableado y comunicacion, siendo estas hasta de 15 m.
+- Para 
 
