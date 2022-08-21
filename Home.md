@@ -68,9 +68,15 @@ Peso: 5 gramos
 
 ## Resultados
 
+CODIGO EN ARDUINO:
+
 ![image](https://user-images.githubusercontent.com/111394091/185540918-680c461b-8406-4cf5-a979-24f9199f7279.png)
 
+CODIGO DE LOS 3 SENSORES PARA LLA INTERFAZ DE MATLAB:
+
 ![image](https://user-images.githubusercontent.com/111394091/185541667-d3625652-741d-45d8-8c56-16b7fb2c93d1.png)
+
+GRAFICAS EN TIEMPO REAL DE LOS DATOS DE LOS 3 SENSORES:
 
 ![image](https://user-images.githubusercontent.com/111394091/185541752-fa8dd98f-9d2a-42b9-add4-6299e2ff47b7.png)
 
@@ -79,6 +85,7 @@ Peso: 5 gramos
 
 ## Conclusiones
 
-- El protocolo RS232 posee un rango de salida de nivel alto para el driver de un rango entre 3 Voltios a 15 Voltios y para un nivel bajo de entre 3 a -15 Voltios, algo completamente diferente a la logica TTL actual. Esto nos permite mayores distancias de cableado y comunicacion, siendo estas hasta de 15 m.
-- Para 
+- El protocolo RS232 posee un rango de salida de nivel alto para el driver de un rango entre 3 Voltios a 15 Voltios y para un nivel bajo de entre 3 a -15 Voltios, algo completamente diferente a la lógica TTL actual. Esto nos permite mayores distancias de cableado y comunicación, siendo estas hasta de 15 m.
+- La comunicación RS232 es una de las mas versátiles, no solo por las distancias que puede manejar, por la gran resistencia al ruido sino también por su simplicidad, esto la hace compatible con muchos dispositivos y microcontroladores sencillos con velocidades de comunicación no muy exigentes.
+- Como se evidencio en la sustentación, muchos de los sensores tienen variaciones significativas debido al ruido, factores como calidad etc. Es por esto que siempre es recomendable promediar los múltiples valores que envía el sensor para capturar y así filtrar la señal.
 
