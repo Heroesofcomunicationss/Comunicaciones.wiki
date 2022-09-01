@@ -32,7 +32,7 @@ Estándar de comunicación muy utilizado en aplicaciones de adquisición y contr
 * Utiliza un cable de dos o tres hilos: Un hilo de datos. un hilo de datos invertidos y un hilo 0 
  *Puede alcanzar 100kbits/s a 1200m
 
-**-I2C **
+**-I2C**
 Es un puerto y protocolo de comunicación serial, define la trama de datos y las conexiones físicas para transferir bits entre 2 dispositivos digitales.
 Los modos de comunicación en I2C se refieren a las distintas tramas que pueden formarse en el bus.
 Existen principalmente dos modos de comunicación:
