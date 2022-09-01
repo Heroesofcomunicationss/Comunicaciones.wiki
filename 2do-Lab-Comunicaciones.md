@@ -44,9 +44,10 @@ Comunicación I2C Arduino
 
 **-Bluetooth**
 El Módulo Bluetooth HC-06 es un dispositivo que soporta conexiones inalámbricas a través del protocolo “Bluetooth”. Sirve para escuchar peticiones de conexión y para generar peticiones de conexión. Si algún dispositivo se conecta, el modulo transmite a este todos los datos que recibe desde un microcontrolador y viceversa. El módulo Bluetooth HC-06 dispone de 4 pines, solo puede actuar como esclavo, dispone de un juego reducido de instrucciones a las que atiende, permite:
-
 * Una conexión sencilla y sin problemas mediante comandos AT a través de una puerta serie.
 * La comunicación de voz y datos a través de una red inalámbrica llamada WPAN.
+
+
 ![image](https://user-images.githubusercontent.com/111394091/187830192-a32da971-fb0c-4a3a-992f-c7882bf6700a.png)
 
 
