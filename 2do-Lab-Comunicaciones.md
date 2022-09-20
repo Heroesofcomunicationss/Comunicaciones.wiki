@@ -53,5 +53,22 @@ El Módulo Bluetooth HC-06 es un dispositivo que soporta conexiones inalámbrica
 
 **-Resistencia shunt**
 Es una resistencia de bajo valor óhmico; la cual se conecta en serie con la carga ( en este caso se conectará en serie con el motor, esto con el fin de medir un voltaje en función de la corriente, vale la pena recalcar que esta resistencia en baja para que el consumo de la resistencia shunt sea bajo estas también se usan como un elemento para la protección del circuito para limitar la corriente de la fuente.
+
 ![image](https://user-images.githubusercontent.com/111394091/187829354-7f0c840d-bdeb-40bf-b5f1-724ce8c14551.png)
+
+## Resultados
+
+El código de ambos arduinos se encuentra en la imagen a continuación:
+
+![image](https://user-images.githubusercontent.com/111394091/191174944-c80a45eb-dbdf-4646-baef-f95c67dd28e8.png)
+
+Teniendo los códigos respectivos para cada arduino, procedemos a realizar el montaje con los elementos ya mencionados en la sección de materiales, los cuales vamos a presentar en las siguientes imágenes, que aparte del montaje, tendrán la comprobación de la buena comunicación I2C para a LCD y la aplicación en el celular por medio de bluetooth:
+
+![image](https://user-images.githubusercontent.com/111394091/191177756-f12893ff-fac6-4bbc-95f1-57b36fd459f8.png)
+![image](https://user-images.githubusercontent.com/111394091/191177810-c5150343-12f0-4eeb-ae03-88c4be8a1ff0.png)
+![image](https://user-images.githubusercontent.com/111394091/191177849-3a32b558-1eb3-455a-9250-68d5d11649a0.png)
+
+## Conclusiones
+
+
 
