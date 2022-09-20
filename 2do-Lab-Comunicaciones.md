@@ -11,7 +11,7 @@ Para esta practica se usaron varios componentes con la finalidad de entender y e
 ![Bus de Campo](https://user-images.githubusercontent.com/111394091/187822273-3d21868b-3c81-4f4e-b0ef-87906d3b8030.png)
 
 ## Materiales
-1. 2 Microcontroladores (STM 32f76 y Arduino UNO)
+1. 2 Microcontroladores (STM 32f76 o Arduino UNO)
 2. Resistencia/Tiza
 3. Jumpers/Conexiones
 4. Protoboard
