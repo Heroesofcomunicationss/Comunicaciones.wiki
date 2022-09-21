@@ -70,5 +70,9 @@ Teniendo los códigos respectivos para cada arduino, procedemos a realizar el mo
 
 ## Conclusiones
 
+-El modulo rs-485 para esta practica permitió la comunicación tanto para un arduino maestro a uno esclavo, donde no necesariamente se debe hacer una comunicación simplex habilitando en alto o bajo el modulo que le corresponde a cada Arduino para definir el receptor y el emisor. También se puede generar la comunicación dúplex  donde se correspondería a conectar los pines DI,DE,RE y R0, a un puerto del sistema embebido y configurarlo directamente por programación y no necesariamente manualmente de forma física.
 
+-Se alcanzaron los conocimientos esperados en cuanto la configuración, programación e implementación del modulo Bluetooth HC-06 con arduino, junto con el desarrollo de la interfaz grafica para el celular diseñada con la herramienta app inventor.
+
+-El protocolo RS485 opera en un sistema de voltaje diferencial; lo que permite ser más inmune al ruido. El sistema de voltaje diferencial también permite que el RS485 proporcione una distancia de transferencia de datos más larga y un uso de voltaje más bajo, lo que ayuda a aumentar la velocidad de los datos. En comparación vemos que el protocolo RS232 tiene como longitud máxima recomendada de 15 metros mientras que los cables de RS485 permiten longitudes de hasta 1.200 metros. Una resistencia tipo shunt en un circuito resulta muy conveniente al momento de querer realizar un monitoreo de la corriente, ya que esta nos da un voltaje en relación con el la corriente que circula por el sistema. Voltaje el cual es el empleado por en las entradas de un microcontrolador para la lectura de las señales.
 
