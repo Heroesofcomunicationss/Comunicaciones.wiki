@@ -9,8 +9,11 @@ _2022_
 Para esta practica de laboratorio se quieren abarcar varios temas relacionados al famoso IoT, o como es conocido comúnmente, el internet de las cosas por el significado de sus siglas. En este caso se quiere implementar una solución por este medio a un problema en la agricultura basándonos en el protocolo MQTT (MQ Telemetry Transport). Por medio de sensores y otras herramientas se propone aumentar la información del entorno en un invernadero y así mismo utilizar la plataforma de servicios en la nube de IoT Ubidots tanto como Broker MQTT como para el procesamiento, almacenamiento, visualización de datos, posible envió de alertas etc.
 ## Esquema
 
+![Alerta (1)](https://user-images.githubusercontent.com/111394091/195233435-3efc41f8-ac3f-4f09-aec9-6435212ee6f2.png)
+
 
 ## Materiales
+
 
 
 ## Conceptos Teóricos
@@ -46,7 +49,8 @@ Y por ultimo definiremos que es Ubidots, Ubidots es una plataforma de Internet d
 ## Bibliografía
 
 https://www.luisllamas.es/que-es-mqtt-su-importancia-como-protocolo-iot/
-
+https://ubidots.com/blog/ubidots-y-nxtiot-se-asocian-para-darle-vida-a-los-objetos/
+https://openwebinars.net/blog/iot-que-es-para-que-sirve-y-como-funciona/
 
 
 
