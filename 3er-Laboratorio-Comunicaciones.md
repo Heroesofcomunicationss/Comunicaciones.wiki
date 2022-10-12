@@ -14,6 +14,11 @@ Para esta practica de laboratorio se quieren abarcar varios temas relacionados a
 
 ## Materiales
 
+Para esta practica implementaremos los siguientes componentes
+1. Sensor CNY70.
+2. Fotorresistencia.
+3. Un DTH que medirá humedad y temperatura.
+4. Una computadora con conexión a internet.
 
 
 ## Conceptos Teóricos
