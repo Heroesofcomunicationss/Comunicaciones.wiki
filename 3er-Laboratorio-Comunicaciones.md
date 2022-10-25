@@ -50,6 +50,27 @@ Uno de los componentes más importantes del protocolo MQTT es la definición y t
 
 Y por ultimo definiremos que es Ubidots, Ubidots es una plataforma de Internet de las cosas (IoT) que permite a las empresas crear aplicaciones IoT que convierten los datos de los sensores en conocimiento práctico y aplicable. Contratar a un equipo de ingeniería para desarrollar una aplicación IoT que funcione y se vea bien es costoso tanto en tiempo como en dinero, así que este es hecho para todos. Ubidots es un recurso eficiente y económico para integrar el poder de IoT en su negocio o proyecto de investigación.
 
+## Resultados
+
+Antes de hablar de los montajes finales, nuestra interfaz en ubidots y el código en arduino, no se nos puede olvidar implementar las debidas librerías para que trabajen con arduino.
+La primera es la librería del sensor DHT11. 
+
+![image](https://user-images.githubusercontent.com/111394091/197663033-c109bc73-d242-46dc-b649-9485d5f2812d.png)
+Y la segunda librería es claramente la del integrado  ESP32. Para esto nos vamos a ubidots a descargar el archivo comprimido ZIP que después introduciremos en arduino. 
+
+![image](https://user-images.githubusercontent.com/111394091/197663480-651f9b95-1142-44f6-8829-bb6fa66a6ec8.png)
+ Luego de haber implementado estas librerías ya procederemos a analizar nuestros códigos de arduino:
+
+![image](https://user-images.githubusercontent.com/111394091/197664557-040645b7-cbd4-4e8a-a614-d3021c0f92ee.png)
+![image](https://user-images.githubusercontent.com/111394091/197664985-ba48b6b0-d7a0-4aab-80f6-54ff2a939edd.png)
+En la primera imagen, aunque se encuentra comentado, lo que haremos es incluir las librerías y posterior a eso definir cada uno de los pines de nuestro modulo ESP32, introduciremos todas las variables necesarias como el token que se nos será dado por la plataforma de UBIDOTS, el SSID y contraseña con la que se podrán conectar a nuestra tarjeta. Después definimos e incluimos las diferentes funciones que ya vienen con la librería para logar la conexión con la plataforma ubidots. Después de esto el código es bastante sencillo, únicamente logramos adquirir los datos por medio de un condicional, los asignamos a variables y los enviaos a ubidots por medio de las funciones antes mencionadas.
+
+Luego de tener nuestro código listo en arduino, se procedió a configurar la plataforma ubidots y crear las diferentes variables correspondientes al invernadero que queríamos implementar. 
+
+![image](https://user-images.githubusercontent.com/111394091/197687416-3ecc8ee5-1222-430e-90b7-bdbc6b1c38e3.png)
+
+
+
 
 ## Bibliografía
 
