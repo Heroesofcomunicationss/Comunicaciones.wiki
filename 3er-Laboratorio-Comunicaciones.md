@@ -61,7 +61,7 @@ Y la segunda librería es claramente la del integrado  ESP32. Para esto nos vamo
 
 ![image](https://user-images.githubusercontent.com/111394091/197663480-651f9b95-1142-44f6-8829-bb6fa66a6ec8.png)
  
-Luego de haber implementado estas librerías ya procederemos a analizar nuestros códigos de arduino:
+Luego de haber implementado estas librerías ya procedimos a analizar nuestros códigos de arduino:
 
 ![image](https://user-images.githubusercontent.com/111394091/197664557-040645b7-cbd4-4e8a-a614-d3021c0f92ee.png)
 ![image](https://user-images.githubusercontent.com/111394091/197664985-ba48b6b0-d7a0-4aab-80f6-54ff2a939edd.png)
