@@ -56,18 +56,59 @@ Antes de hablar de los montajes finales, nuestra interfaz en ubidots y el códig
 La primera es la librería del sensor DHT11. 
 
 ![image](https://user-images.githubusercontent.com/111394091/197663033-c109bc73-d242-46dc-b649-9485d5f2812d.png)
+
 Y la segunda librería es claramente la del integrado  ESP32. Para esto nos vamos a ubidots a descargar el archivo comprimido ZIP que después introduciremos en arduino. 
 
 ![image](https://user-images.githubusercontent.com/111394091/197663480-651f9b95-1142-44f6-8829-bb6fa66a6ec8.png)
- Luego de haber implementado estas librerías ya procederemos a analizar nuestros códigos de arduino:
+ 
+Luego de haber implementado estas librerías ya procederemos a analizar nuestros códigos de arduino:
 
 ![image](https://user-images.githubusercontent.com/111394091/197664557-040645b7-cbd4-4e8a-a614-d3021c0f92ee.png)
 ![image](https://user-images.githubusercontent.com/111394091/197664985-ba48b6b0-d7a0-4aab-80f6-54ff2a939edd.png)
+
 En la primera imagen, aunque se encuentra comentado, lo que haremos es incluir las librerías y posterior a eso definir cada uno de los pines de nuestro modulo ESP32, introduciremos todas las variables necesarias como el token que se nos será dado por la plataforma de UBIDOTS, el SSID y contraseña con la que se podrán conectar a nuestra tarjeta. Después definimos e incluimos las diferentes funciones que ya vienen con la librería para logar la conexión con la plataforma ubidots. Después de esto el código es bastante sencillo, únicamente logramos adquirir los datos por medio de un condicional, los asignamos a variables y los enviaos a ubidots por medio de las funciones antes mencionadas.
 
 Luego de tener nuestro código listo en arduino, se procedió a configurar la plataforma ubidots y crear las diferentes variables correspondientes al invernadero que queríamos implementar. 
 
 ![image](https://user-images.githubusercontent.com/111394091/197687416-3ecc8ee5-1222-430e-90b7-bdbc6b1c38e3.png)
+
+Eventualmente, aparte de poder configurar cada una de las variables que podíamos extraer de nuestro invernadero, en ubidots también podemos crear y personalizar eventos que enviaran alertas a donde queramos, esto lo pudimos realizar en la pestaña que esta seguida a la de configuración de variables( THEN actions), en esta pestaña se nos permite adjuntar correos electrónicos y personalizar el mensaje que queremos enviar, así como también por SMS.
+
+![image](https://user-images.githubusercontent.com/111394091/197696387-88ef8f62-e903-4ee4-ba3c-7f69963a5b72.png)
+
+Como ultima etapa configurable, podemos indicarle a ubidots los horarios y tiempos específicos en donde deseamos recibir estas alertas o simplemente información de nuestras variables.
+
+![image](https://user-images.githubusercontent.com/111394091/197696608-bb2ddabe-6166-4884-91dc-c4056b315292.png)
+
+Y es así como podemos comunicar nuestro invernadero con nuestro teléfono por medio de la plataforma, una vez terminamos toda esta etapa de configuración y preparación, únicamente queda observar los resultados... Por tanto obtuvimos una interfaz en ubidots bastante sencilla y con un diseño elegante y minimalista donde tenemos la información de cada uno de los sensores o variables:
+
+![image](https://user-images.githubusercontent.com/111394091/197697186-f9e812b1-c7c2-4484-a3f9-29b3b88ff62a.png)
+
+De la misma forma verificamos que ubidots retornara los datos de manera correcta a nuestro arduino:
+
+![image](https://user-images.githubusercontent.com/111394091/197697577-884b0fde-3d06-4f86-8eee-1c36877ebc5e.png)
+
+Y efectivamente llegaron a nuestro correo alertas de cada una de las variables, indicándonos el valor que tomaba la fotorresistencia y la hora del testeo:
+
+![image](https://user-images.githubusercontent.com/111394091/197697905-63b2ab2d-0d26-4159-8f5e-2081e8e59676.png)
+
+Por ultimo en la plataforma logramos la manera de graficar las variables en el tiempo y hacerlas accesibles al usuario con el fin de poder analizar (si se requiere) mas a detalle el entorno de nuestro invernadero y el funcionamiento de los sensores:
+
+![image](https://user-images.githubusercontent.com/111394091/197698807-e1e8d10e-0b01-49fa-97b7-a551131bb0a0.png)
+![image](https://user-images.githubusercontent.com/111394091/197698840-5f50edfa-bda7-438f-810f-ffdd88a6e55d.png)
+
+Por último adjuntamos fotos del funcionamiento de la comunicación en el laboratorio por computador, celular y del montaje en cuestión:
+
+![image](https://user-images.githubusercontent.com/111394091/197699111-f590cb40-8b3e-4fe2-92d5-2f6c61394df1.png)
+![image](https://user-images.githubusercontent.com/111394091/197699124-4fcb0322-77ab-48b4-893b-25ca21112e6a.png)
+![image](https://user-images.githubusercontent.com/111394091/197699153-ba5ad254-242e-4e8e-b9f6-bd94e25d5e27.png)
+
+
+
+
+
+
+
 
 
 
