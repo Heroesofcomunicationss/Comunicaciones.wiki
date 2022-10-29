@@ -103,6 +103,14 @@ Por último adjuntamos fotos del funcionamiento de la comunicación en el labora
 ![image](https://user-images.githubusercontent.com/111394091/197699124-4fcb0322-77ab-48b4-893b-25ca21112e6a.png)
 ![image](https://user-images.githubusercontent.com/111394091/197699153-ba5ad254-242e-4e8e-b9f6-bd94e25d5e27.png)
 
+## Conclusiones
+
+-El IoT (Internet de las cosas) es una tecnología que resulta muy importante para las aplicaciones de hoy en día, ya que permite el manejo o control de variables ya sean físicas o no de una manera remota; lo que reduce las operaciones in situ y permite una mayor independencia del proceso; además esta tecnología permite configurar alarmas o recordatorios que mantienen a la persona encargada al tanto del proceso.
+
+-La comunicación mediante el protocolo MQTT y el software ubidots permitió una comunicación efectiva del sistema agrícola; en donde se generaban mensajes automáticamente al correo de una persona encargada cuando no se estaban cumpliendo las condiciones óptimas para el desarrollo de las plantas, lo cual es muy útil ya que la notificación se da solo en el momento necesario y se alerta a la persona encargada.
+
+-Durante la practica de este laboratorio se logro conocer herramientas útiles e intuitivas en el ámbito de las comunicaciones por medio de internet así como lo es ubidots, plataforma que hace posible el IoT.
+
 
 
 
