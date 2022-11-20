@@ -13,18 +13,27 @@ En las cadenas de producción como fábricas y almacenes, la supervisión es vit
 # Materiales
 
 1.ESP32
+
 2.SERVOMOTOR
+
 3.RFID rc522
+
 4.LCD
+
 5.ARDUINO NANO
+
 6.SENSOR DHT
+
 7.POTENCIÓMETRO (Motor Banda Trans)
+
 8.PROTO BOARD
+
 9.SENSOR CNY
+
 10.SENSOR DE FLEXIÓN (Galga)
 
 
-#Conceptos Teóricos
+# Conceptos Teóricos
 
 En primera instancia,  debido a que este proyecto se puede emplear en cualquier fábrica, se hará uso del programa Solid Works para simular una fábrica y aportar más contexto en el proyecto. De forma física se utilizarán varios módulos que explicaremos a continuación junto con un controlador ARDUINO nano para varios de los sensores.
 Dentro de los protocolos  a usar en este proyecto tenemos los siguientes:
