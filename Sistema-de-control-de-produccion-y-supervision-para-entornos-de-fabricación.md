@@ -132,6 +132,7 @@ https://www.tiktok.com/@mechanics_and_actuators/video/7167866767996472581?is_cop
 # Referencias
 
 [1]https://www.luisllamas.es/que-es-mqtt-su-importancia-como-protocolo-iot/ 
+
 [2]https://ubidots.com/blog/ubidots-y-nxtiot-se-asocian-para-darle-vida-a-los-objetos/ https://openwebinars.net/blog/iot-que-es-para-que-sirve-y-como-funciona/
 
 
